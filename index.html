@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Layag · Province of Tawi-Tawi · Gobyernong kaSali ang lahat</title>
+  <meta name="description" content="Official website concept for the Provincial Government of Tawi-Tawi, BARMM. Tawi-Tawi to the World. Gobyernong kaSali ang lahat.">
+  <meta name="theme-color" content="#0C0D0C">
+  <link rel="icon" href="assets/img/seal.png">
+  <script>
+    document.documentElement.classList.add('js');
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion-ok');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500;1,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/bud-bongao-aerial.jpg">
+  <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="top">
+    <div class="govbar">
+      <div class="govbar__in">
+        <a href="https://www.gov.ph/" class="govbar__ph">GOVPH</a>
+        <span class="govbar__txt">Republic of the Philippines <span class="sep" aria-hidden="true">/</span> Provincial Government of Tawi-Tawi</span>
+        <span class="govbar__status" data-open-status-wrap><span class="dot" aria-hidden="true"></span><span data-open-status>Capitol hours: Monday–Friday, 8:00 am – 5:00 pm</span></span>
+      </div>
+    </div>
+    <div class="nav">
+      <a class="brand" href="#top" aria-label="Province of Tawi-Tawi, back to top">
+        <img class="brand__seal" src="assets/img/seal.png" alt="" width="40" height="40">
+        <span class="brand__word" data-brand-word>TAWI-TAWI</span>
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="#towns">Islands</a>
+        <a href="#leaders">Leaders</a>
+        <a href="#works">Works</a>
+        <a href="#pride">Pride</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#services">Services</a>
+        <a href="#news">News</a>
+        <a href="#policies">Policies</a>
+      </nav>
+      <a class="nav__cta" href="#contact">Contact</a>
+      <button class="nav__menu" type="button" aria-expanded="false" aria-controls="drawer"><span class="nav__menu-label">Menu</span><span class="nav__burger" aria-hidden="true"><i></i><i></i></span></button>
+    </div>
+    <div class="drawer" id="drawer" hidden>
+      <nav aria-label="Mobile">
+        <a href="#towns"><span>01</span>Islands</a>
+        <a href="#leaders"><span>02</span>Leaders</a>
+        <a href="#works"><span>03</span>Works</a>
+        <a href="#pride"><span>04</span>Pride</a>
+        <a href="#agenda"><span>05</span>Agenda</a>
+        <a href="#services"><span>06</span>Services</a>
+        <a href="#news"><span>07</span>News</a>
+        <a href="#policies"><span>08</span>Policies</a>
+        <a href="#contact"><span>09</span>Contact</a>
+      </nav>
+      <p class="drawer__foot">Gobyernong kaSali ang lahat</p>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <div class="passage">
+    <div class="scene">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__stage">
+        <div class="hero__photo">
+          <img src="assets/img/bud-bongao-aerial.jpg" alt="Aerial view of Bud Bongao rising over Bongao, with reef flats and turquoise water in front" width="2000" height="935" fetchpriority="high">
+        </div>
+        <canvas class="hero__clouds" aria-hidden="true"></canvas>
+        <div class="hero__veil" aria-hidden="true"></div>
+        <div class="hero__copy wrap">
+          <p class="kicker kicker--light">Province of Tawi-Tawi · BARMM · Since 1973</p>
+          <h1 class="hero__title" id="hero-title"><span class="ln">Tawi-Tawi</span> <span class="ln"><em>to the World</em></span></h1>
+          <p class="hero__sub">Eleven municipalities, one sea, and a government that keeps everyone in. <span class="tag">Gobyernong kaSali ang lahat.</span></p>
+          <a class="btn hero__cta" href="#towns">Explore the islands <span class="pill__arrow" aria-hidden="true">&darr;</span></a>
+        </div>
+        <p class="hero__cap" aria-hidden="true"><span>Bud Bongao, from the air</span><span class="hero__scroll">Scroll to set sail</span></p>
+      </div>
+    </section>
+
+
+    <section class="islands" tabindex="-1" aria-labelledby="towns-title">
+      <canvas class="swell swell--near" aria-hidden="true"></canvas>
+      <canvas class="swell swell--far" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <div class="sec-head sec-head--light"><p class="idx">01</p><p class="kicker kicker--light">The archipelago</p></div>
+        <h2 id="towns-title">Eleven towns. <em>One sea.</em></h2>
+        <p class="guide">Choose an island to sail there.</p>
+        <div class="archi" data-archi>
+          <div class="archi__map" role="group" aria-label="Municipalities of Tawi-Tawi">
+            <svg class="lanes" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+              <path/>
+            </svg>
+            <button class="isle isle--capital" type="button" data-town="bongao" style="--x:40;--y:55;--s:1.25;--r:-14deg;--b:56% 44% 61% 39% / 49% 58% 42% 51%" aria-controls="town-bongao"><span class="isle__land" aria-hidden="true"></span><span class="isle__name">Bongao <small>Capital</small></span></button>
+            <button class="isle" type="button" data-town="languyan" style="--x:63;--y:16;--s:1.15;--r:22deg;--b:62% 38% 46% 54% / 40% 52% 48% 60%" aria-controls="town-languyan"><span class="isle__land" aria-hidden="true"></span><span class="isle__name">Languyan</span></button>
+            <button class="isle" type="button" data-town="mapun" style="--x:11;--y:39;--s:1;--r:8deg;--b:48% 52% 58% 42% / 55% 45% 55% 45%" aria-controls="town-mapun"><span class="isle__land" aria-hidden="true"></span><span class="isle__name">Mapun</span></button>
+            <button class="isle" type="button" data-town="panglima-sugala" style="--x:43;--y:29;--s:1.2;--r:30deg;--b:40% 60% 52% 48% / 58% 42% 58% 42%" aria-controls="town-panglima-sugala"><span class="isle__land" aria-hidden="true"></span><span class="isle__name">Panglima Sugala</span></button>
+            <button class="isle" type="button" data-town="sapa-sapa" style="--x:67;--y:58;--s:.85;--r:-6deg;--b:55% 45% 40% 60% / 45% 60% 40% 55%" aria-controls="town-sapa-sapa"><span class="isle__land" aria-hidden="true"></span><span class="isle__name">Sapa-Sapa</span></button>
+            <button class="isle" type="button" data-town="sibutu" style="--x:25;--y:74;--s:.95;--r:-25deg;--b:58% 42% 50% 50% / 42% 55% 45% 58%" aria-controls="town-sibutu"><span class="isle__land" aria-hidden="true"></span><span class="isle__name">Sibutu</span></button>
+            <button class="isle" type="button" data-town="simunul" style="--x:49;--y:81;--s:.8;--r:12deg;--b:50% 50% 62% 38% / 60% 40% 60% 40%" aria-controls="town-simunul"><span class="isle__land" aria-hidden="true"></span><span class="isle__name">Simunul</span></button>
+            <button class="isle" type="button" data-town="sitangkai" style="--x:10;--y:89;--s:.9;--r:-18deg;--b:44% 56% 48% 52% / 52% 48% 56% 44%" aria-controls="town-sitangkai"><span class="isle__land" aria-hidden="true"></span><span class="isle__name">Sitangkai</span></button>
+            <button class="isle" type="button" data-town="south-ubian" style="--x:86;--y:19;--s:.85;--r:40deg;--b:60% 40% 55% 45% / 48% 52% 48% 52%" aria-controls="town-south-ubian"><span class="isle__land" aria-hidden="true"></span><span class="isle__name">South Ubian</span></button>
+            <button class="isle" type="button" data-town="tandubas" style="--x:86;--y:43;--s:.9;--r:-30deg;--b:46% 54% 60% 40% / 56% 44% 52% 48%" aria-controls="town-tandubas"><span class="isle__land" aria-hidden="true"></span><span class="isle__name">Tandubas</span></button>
+            <button class="isle" type="button" data-town="turtle-islands" style="--x:14;--y:14;--s:.75;--r:5deg;--b:52% 48% 45% 55% / 50% 50% 50% 50%" aria-controls="town-turtle-islands"><span class="isle__land" aria-hidden="true"></span><span class="isle__name">Turtle Islands</span></button>
+            <canvas class="foam" aria-hidden="true"></canvas>
+            <div class="boat" aria-hidden="true">
+        <svg viewBox="-50 -52 100 72" width="96" height="70">
+          <ellipse class="boat__ripple" cx="0" cy="12" rx="42" ry="6"/>
+          <line x1="-2" y1="4" x2="-2" y2="-48" class="boat__mast"/>
+          <path class="boat__sail boat__sail--a" d="M0 -46 L 30 -40 L 26 -4 L 0 -6 Z"/>
+          <path class="boat__band" d="M1 -34 L 28.6 -28.5 L 28 -22 L 1 -25 Z"/>
+          <path class="boat__band boat__band--b" d="M1 -20 L 27.6 -16 L 27.2 -11 L 1 -13 Z"/>
+          <path class="boat__sail boat__sail--b" d="M-4 -40 L -26 -8 L -4 -7 Z"/>
+          <path class="boat__hull" d="M-46 -2 Q -42 12 -20 13 L 22 13 Q 42 11 48 -8 L 40 -2 Z"/>
+          <path class="boat__deck" d="M-40 0 L 40 0 L 38 3 L -38 3 Z"/>
+        </svg>
+      </div>
+
+            <span class="archi__compass" aria-hidden="true">N</span>
+            <p class="archi__note">Illustrated map · Not to scale</p>
+          </div>
+          <div class="port">
+            <div class="port-controls">
+              <b data-name>Bongao</b><span data-counter>01 / 11</span>
+              <button aria-label="Previous town" data-prev>←</button>
+              <button aria-label="Next town" data-next>→</button>
+            </div>
+          <div class="archi__towns" data-towns aria-live="polite">
+            <article class="town" id="town-bongao" data-town="bongao">
+              <figure class="town__photo"><img src="assets/img/bud-bongao-aerial.jpg" alt="Bud Bongao rising behind the coast and turquoise water of Bongao" loading="lazy" width="2000" height="935"></figure>
+              <div class="town__body">
+                <img class="town__seal" src="assets/img/seals/bongao.png" alt="Seal of the Municipality of Bongao" width="62" height="64" loading="lazy">
+                <p class="town__tag">Capital municipality</p>
+                <h3 class="town__name">Bongao</h3>
+                <ul class="town__facts">
+                  <li><b>35</b> barangays, 33 of them coastal</li>
+                  <li><b>116,118</b> people (PSA 2020)</li>
+                  <li>A municipality since August 26, 1958, by Executive Order No. 355</li>
+                  <li>Home of Bud Bongao and the Provincial Capitol on Capitol Hills</li>
+                </ul>
+              </div>
+            </article>
+            <article class="town" id="town-languyan" data-town="languyan">
+              <figure class="town__photo town__photo--none"><img class="town__seal" src="assets/img/seals/languyan.png" alt="Seal of the Municipality of Languyan" width="62" height="64" loading="lazy"></figure>
+              <div class="town__body">
+                <p class="town__tag">Municipality</p>
+                <h3 class="town__name">Languyan</h3>
+                <ul class="town__facts">
+                  <li>Where Gov. Mang Sali was raised, and where he served as Mayor for 3 terms</li>
+                  <li>One of the seven principalities of Tawi-Tawi under the Sultanate of Sulu</li>
+                </ul>
+              </div>
+            </article>
+            <article class="town" id="town-mapun" data-town="mapun">
+              <figure class="town__photo town__photo--none"><img class="town__seal" src="assets/img/seals/mapun.png" alt="Seal of the Municipality of Mapun" width="62" height="64" loading="lazy"></figure>
+              <div class="town__body">
+                <p class="town__tag">Municipality</p>
+                <h3 class="town__name">Mapun</h3>
+                <ul class="town__facts">
+                  <li>Home of the Jama Mapun, “people of Mapun”, who speak Pullun Mapun</li>
+                  <li>One of the places traversed by the Magellan-Elcano expedition</li>
+                  <li>Its name comes from “maaf” and “ampun”: forgiveness</li>
+                </ul>
+              </div>
+            </article>
+            <article class="town" id="town-panglima-sugala" data-town="panglima-sugala">
+              <figure class="town__photo town__photo--none"><img class="town__seal" src="assets/img/seals/panglima-sugala.png" alt="Seal of the Municipality of Panglima Sugala" width="62" height="64" loading="lazy"></figure>
+              <div class="town__body">
+                <p class="town__tag">Municipality</p>
+                <h3 class="town__name">Panglima Sugala</h3>
+                <ul class="town__facts">
+                  <li>Once the principality of Dungon, “now named Panglima Sugala”</li>
+                  <li>Batu-Batu, the former provincial capital, lies here</li>
+                </ul>
+              </div>
+            </article>
+            <article class="town" id="town-sapa-sapa" data-town="sapa-sapa">
+              <figure class="town__photo town__photo--band"><img src="assets/img/news-panampangan-cleanup.webp" alt="Volunteers on the white sand of Panampangan Island during a clean-up drive" loading="lazy" width="1920" height="1280"></figure>
+              <div class="town__body">
+                <img class="town__seal" src="assets/img/seals/sapa-sapa.png" alt="Seal of the Municipality of Sapa-Sapa" width="62" height="64" loading="lazy">
+                <p class="town__tag">Municipality</p>
+                <h3 class="town__name">Sapa-Sapa</h3>
+                <ul class="town__facts">
+                  <li>A 2003 provincial resolution (No. 03-2003) declares “Panampangan, Municipality of Sapa-Sapa” a protected area</li>
+                  <li>Panampangan Island hosted a clean-up drive on November 26, 2026</li>
+                </ul>
+              </div>
+            </article>
+            <article class="town" id="town-sibutu" data-town="sibutu">
+              <figure class="town__photo town__photo--top"><img src="assets/img/sheik-makdum-shrine.jpg" alt="The white and mint-green gate of the Sheik Makdum Shrine in Sibutu" loading="lazy" width="2000" height="1500"></figure>
+              <div class="town__body">
+                <img class="town__seal" src="assets/img/seals/sibutu.png" alt="Seal of the Municipality of Sibutu" width="62" height="64" loading="lazy">
+                <p class="town__tag">Municipality</p>
+                <h3 class="town__name">Sibutu</h3>
+                <ul class="town__facts">
+                  <li>Where the Islamic missionary Sheik Karimul Makdum first landed, in the 13th century</li>
+                  <li><b>114.3275</b> km² (DENR 2015)</li>
+                  <li>Sibutu Hill rises to 131 metres above sea level</li>
+                </ul>
+              </div>
+            </article>
+            <article class="town" id="town-simunul" data-town="simunul">
+              <figure class="town__photo"><img src="assets/img/simunul-aerial.jpg" alt="Aerial view of Simunul: stilt houses and a long pier over the sea" loading="lazy" width="1280" height="720"></figure>
+              <div class="town__body">
+                <img class="town__seal" src="assets/img/seals/simunul.png" alt="Seal of the Municipality of Simunul" width="62" height="64" loading="lazy">
+                <p class="town__tag">Municipality</p>
+                <h3 class="town__name">Simunul</h3>
+                <ul class="town__facts">
+                  <li>Islam came to Simunul in the 13th century, which the provincial history calls one of two milestones in Philippine history</li>
+                </ul>
+              </div>
+            </article>
+            <article class="town" id="town-sitangkai" data-town="sitangkai">
+              <figure class="town__photo"><img src="assets/img/sitangkai-turquoise-house.jpg" alt="A bright turquoise building over the water in Sitangkai, hung with coloured banners" loading="lazy" width="2000" height="1325"></figure>
+              <div class="town__body">
+                <img class="town__seal" src="assets/img/seals/sitangkai.png" alt="Seal of the Municipality of Sitangkai" width="62" height="64" loading="lazy">
+                <p class="town__tag">1st class municipality</p>
+                <h3 class="town__name">Sitangkai</h3>
+                <ul class="town__facts">
+                  <li><b>13</b> islands</li>
+                  <li>Called the “seaweeds Capital of the Philippines”</li>
+                  <li>About 50 minutes from Bongao by fast craft</li>
+                </ul>
+              </div>
+            </article>
+            <article class="town" id="town-south-ubian" data-town="south-ubian">
+              <figure class="town__photo town__photo--none"><img class="town__seal" src="assets/img/seals/south-ubian.png" alt="Seal of the Municipality of South Ubian" width="62" height="62" loading="lazy"></figure>
+              <div class="town__body">
+                <p class="town__tag">Municipality</p>
+                <h3 class="town__name">South Ubian</h3>
+                <ul class="town__facts">
+                  <li>Ubian/Tabawan was one of the seven principalities of Tawi-Tawi under the Sultanate of Sulu</li>
+                </ul>
+              </div>
+            </article>
+            <article class="town" id="town-tandubas" data-town="tandubas">
+              <figure class="town__photo town__photo--none"><img class="town__seal" src="assets/img/seals/tandubas.png" alt="Seal of the Municipality of Tandubas" width="62" height="62" loading="lazy"></figure>
+              <div class="town__body">
+                <p class="town__tag">Municipality</p>
+                <h3 class="town__name">Tandubas</h3>
+                <ul class="town__facts">
+                  <li>“Sapa-Sapa and Tandubas” formed one of the seven principalities under the Sultanate of Sulu</li>
+                </ul>
+              </div>
+            </article>
+            <article class="town" id="town-turtle-islands" data-town="turtle-islands">
+              <figure class="town__photo town__photo--none"><img class="town__seal" src="assets/img/seals/turtle-islands.png" alt="Seal of the Municipality of Turtle Islands" width="62" height="64" loading="lazy"></figure>
+              <div class="town__body">
+                <p class="town__tag">Municipality</p>
+                <h3 class="town__name">Turtle Islands</h3>
+                <ul class="town__facts">
+                  <li>The Jama Mapun also live on the Turtle (Taganak) Islands</li>
+                  <li>A 1999 resolution of the Sangguniang Panlalawigan endorsed proclaiming the entire Turtle Islands a wildlife sanctuary</li>
+                </ul>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+    <div id="towns" aria-hidden="true"></div>
+    </div>
+    <!-- ===================== STATEMENT ===================== -->
+    <section class="statement" id="about" aria-labelledby="about-h">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="idx">02</p>
+          <h2 id="about-h" class="kicker">The province</h2>
+        </div>
+        <p class="statement__text" data-statement>Tawi-Tawi takes its name from <em>jau</em>, the Malay word for far. Its roots go back at least 1,000 years, to the Sama, Jama Mapun and Badjao. Since 1973 it has been a province of its own: eleven municipalities, one sea, and one promise. Gobyernong kaSali ang lahat.</p>
+        <dl class="facts">
+          <div class="fact"><dt>Created</dt><dd><strong data-count="1973" data-plain>1973</strong><span>Presidential Decree 302, separate from Sulu</span></dd></div>
+          <div class="fact"><dt>Municipalities</dt><dd><strong data-count="11">11</strong><span>From Mapun to Sibutu</span></dd></div>
+          <div class="fact"><dt>Capital</dt><dd><strong>Bongao</strong><span>Provincial Capitol, Capitol Hills, Tubig Boh</span></dd></div>
+          <div class="fact"><dt>Region</dt><dd><strong>BARMM</strong><span>Bangsamoro Autonomous Region in Muslim Mindanao</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===================== LEADERS ===================== -->
+    <section class="leaders" id="leaders" aria-labelledby="leaders-h">
+      <div class="wrap leaders__wrap">
+        <div class="sec-head sec-head--light">
+          <p class="idx">03</p>
+          <h2 id="leaders-h" class="kicker kicker--light">The leaders</h2>
+        </div>
+        <div class="leaders__tabs" role="tablist" aria-label="Choose a leader">
+          <button type="button" role="tab" id="tab-gov" aria-controls="panel-gov" aria-selected="true">Governor</button>
+          <button type="button" role="tab" id="tab-vg" aria-controls="panel-vg" aria-selected="false" tabindex="-1">Vice Governor</button>
+        </div>
+
+        <div class="leaders__stage" data-leaders>
+          <article class="leader is-active" id="panel-gov" role="tabpanel" aria-labelledby="tab-gov" data-leader="gov">
+            <p class="leader__giant" aria-hidden="true" data-depth="-0.6">MANG</p>
+            <figure class="leader__cut" data-depth="1">
+              <img src="assets/img/governor-cutout.png" alt="Governor Yshmael “Mang” I. Sali in a green polo, arms crossed" width="794" height="1100" loading="lazy">
+            </figure>
+            <div class="leader__info">
+              <p class="leader__role">Governor</p>
+              <h3 class="leader__name">Yshmael “Mang” I.&nbsp;Sali</h3>
+              <p class="leader__lede">Known as <em>amah</em>, father, of Tawi-Tawi. Raised in Languyan, elected governor in 2019.</p>
+              <ol class="timeline">
+                <li><span>1988–1994</span>Barangay captain and ABC president</li>
+                <li><span>Languyan</span>Vice mayor, then municipal administrator</li>
+                <li><span>3 terms</span>Mayor of Languyan</li>
+                <li><span>2019</span>Elected Governor of Tawi-Tawi</li>
+              </ol>
+              <a class="link-arrow link-arrow--light" href="https://tawi-tawi.gov.ph/the-governor/">Read the Governor’s story</a>
+            </div>
+          </article>
+
+          <article class="leader" id="panel-vg" role="tabpanel" aria-labelledby="tab-vg" data-leader="vg">
+            <p class="leader__giant" aria-hidden="true" data-depth="-0.6">ALAS</p>
+            <figure class="leader__cut leader__cut--vg" data-depth="1">
+              <img src="assets/img/vice-governor-cutout.png" alt="Vice Governor Al-Syed A. Sali in a green polo and patterned headband, arms crossed" width="1100" height="1100" loading="lazy">
+            </figure>
+            <div class="leader__info">
+              <p class="leader__role">Vice Governor</p>
+              <h3 class="leader__name">Hon. Al-Syed A.&nbsp;Sali</h3>
+              <p class="leader__lede">“Alas”. Presiding officer of the Sangguniang Panlalawigan, the provincial board that passes the province’s resolutions and ordinances.</p>
+              <ol class="timeline">
+                <li><span>10 + 2</span>Presides over 10 district board members and 2 ex officio members</li>
+                <li><span>2 districts</span>First District and Second District of Tawi-Tawi</li>
+              </ol>
+              <a class="link-arrow link-arrow--light" href="https://tawi-tawi.gov.ph/sangguniang-panlalawigan/">Meet the Sangguniang Panlalawigan</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SP ===================== -->
+    <section class="council" id="council" aria-labelledby="council-h">
+      <div class="wrap">
+        <div class="council__head">
+          <div class="sec-head">
+            <p class="idx">04</p>
+            <p class="kicker">Sangguniang Panlalawigan · 2025 roster</p>
+          </div>
+          <h2 id="council-h" class="display">The faces of the<br>provincial board.</h2>
+          <div class="chips" role="group" aria-label="Filter the board" data-filter="council">
+            <button type="button" class="chip" aria-pressed="true" data-f="all">All <span>14</span></button>
+            <button type="button" class="chip" aria-pressed="false" data-f="d1">1st District <span>6</span></button>
+            <button type="button" class="chip" aria-pressed="false" data-f="d2">2nd District <span>4</span></button>
+            <button type="button" class="chip" aria-pressed="false" data-f="ex">Ex officio <span>2</span></button>
+            <button type="button" class="chip" aria-pressed="false" data-f="off">Officers <span>2</span></button>
+          </div>
+        </div>
+
+        <ul class="faces" data-faces>
+          <li class="face face--lead" data-g="off">
+            <div class="face__img face__img--cut"><img src="assets/img/vice-governor-cutout.png" alt="Vice Governor Al-Syed A. Sali" width="1100" height="1100" loading="lazy"></div>
+            <p class="face__name">HON. AL-SYED A. SALI</p><p class="face__role">Vice Governor, presiding officer</p>
+          </li>
+          <li class="face" data-g="off">
+            <div class="face__img"><img src="assets/img/sp/attydayang.jpg" alt="Atty. Dayang-Dayang Khadija Baguinda-Dambong" width="250" height="300" loading="lazy"></div>
+            <p class="face__name">Atty. Dayang-Dayang Khadija Baguinda-Dambong</p><p class="face__role">Secretary, Sangguniang Panlalawigan</p>
+          </li>
+          <li class="face" data-g="d1">
+            <div class="face__img"><img src="assets/img/sp/abdurahman.jpg" alt="Hon. Ershad T. Abdurahman" width="250" height="300" loading="lazy"></div>
+            <p class="face__name">HON. ERSHAD T. ABDURAHMAN</p><p class="face__role">Board Member, First District</p>
+          </li>
+          <li class="face" data-g="d1">
+            <div class="face__img"><img src="assets/img/sp/tatiahaja.jpg" alt="Hon. Michail K. Ahaja" width="250" height="300" loading="lazy"></div>
+            <p class="face__name">HON. MICHAIL K. AHAJA</p><p class="face__role">Board Member, First District</p>
+          </li>
+          <li class="face" data-g="d1">
+            <div class="face__img"><img src="assets/img/sp/aaronahamad.jpg" alt="Hon. Arron Fhadz C. Ahamad" width="250" height="300" loading="lazy"></div>
+            <p class="face__name">HON. ARRON FHADZ C. AHAMAD</p><p class="face__role">Board Member, First District</p>
+          </li>
+          <li class="face" data-g="d1">
+            <div class="face__img"><img src="assets/img/sp/rodelakip.jpg" alt="Hon. Rodel R. Akip" width="250" height="300" loading="lazy"></div>
+            <p class="face__name">HON. RODEL R. AKIP</p><p class="face__role">Board Member, First District</p>
+          </li>
+          <li class="face" data-g="d1">
+            <div class="face__img"><img src="assets/img/sp/ladjahali.jpg" alt="Hon. Edzfar S. Ladjahali" width="250" height="300" loading="lazy"></div>
+            <p class="face__name">HON. EDZFAR S. LADJAHALI</p><p class="face__role">Board Member, First District</p>
+          </li>
+          <li class="face" data-g="d1">
+            <div class="face__img"><img src="assets/img/sp/samsuyamark.jpg" alt="Hon. Mark Renil M. Samsuya" width="250" height="300" loading="lazy"></div>
+            <p class="face__name">HON. MARK RENIL M. SAMSUYA</p><p class="face__role">Board Member, First District</p>
+          </li>
+          <li class="face" data-g="d2">
+            <div class="face__img"><img src="assets/img/sp/ladjabassal.jpg" alt="Hon. Alfilrada M. Ladjabassal" width="250" height="300" loading="lazy"></div>
+            <p class="face__name">HON. ALFILRADA M. LADJABASSAL</p><p class="face__role">Board Member, Second District</p>
+          </li>
+          <li class="face" data-g="d2">
+            <div class="face__img"><img src="assets/img/sp/masdal.jpg" alt="Hon. Melhan J. Masdal" width="250" height="300" loading="lazy"></div>
+            <p class="face__name">HON. MELHAN J. MASDAL</p><p class="face__role">Board Member, Second District</p>
+          </li>
+          <li class="face" data-g="d2">
+            <div class="face__img"><img src="assets/img/sp/mohammadali.jpg" alt="Hon. Alshid L. Mohammad Ali" width="250" height="300" loading="lazy"></div>
+            <p class="face__name">HON. ALSHID L. MOHAMMAD ALI</p><p class="face__role">Board Member, Second District</p>
+          </li>
+          <li class="face" data-g="d2">
+            <div class="face__img"><img src="assets/img/sp/mohammadmonel.jpg" alt="Hon. Jonel I. Mohammad Monel" width="250" height="300" loading="lazy"></div>
+            <p class="face__name">HON. JONEL I. MOHAMMAD MONEL</p><p class="face__role">Board Member, Second District</p>
+          </li>
+          <li class="face" data-g="ex">
+            <div class="face__img"><img src="assets/img/sp/hasanalsali.jpg" alt="Hon. Hasanal Jeoffrey A. Sali" width="250" height="300" loading="lazy"></div>
+            <p class="face__name">HON. HASANAL JEOFFREY A. SALI</p><p class="face__role">Ex officio · Liga ng mga Barangay, Provincial Chapter President</p>
+          </li>
+          <li class="face" data-g="ex">
+            <div class="face__img"><img src="assets/img/sp/matbask.jpg" alt="Hon. Nurshadar D. Matba" width="250" height="300" loading="lazy"></div>
+            <p class="face__name">HON. NURSHADAR D. MATBA</p><p class="face__role">Ex officio · SK Federation President</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== WORKS ===================== -->
+    <section class="works" id="works" aria-labelledby="works-h">
+      <div class="wrap">
+        <div class="works__head">
+          <div class="sec-head">
+            <p class="idx">05</p>
+            <p class="kicker">The works</p>
+          </div>
+          <h2 id="works-h" class="display">Built for the<br>islands.</h2>
+          <p class="works__intro">From the grand mosque to water and power for the farthest towns. Open a work to read what the site records about it.</p>
+        </div>
+
+        <ol class="worklist" data-worklist>
+          <li class="work" data-preview="assets/img/masjid-raayat.jpg">
+            <button type="button" class="work__row" aria-expanded="false" aria-controls="work-1">
+              <span class="work__n">01</span><span class="work__t">Masjid Raayat</span><span class="work__m">Grand mosque</span><span class="work__s">Named in the Governor’s bio</span><span class="work__plus" aria-hidden="true"></span>
+            </button>
+            <div class="work__body" id="work-1">
+              <figure class="work__fig"><img src="assets/img/masjid-raayat.jpg" alt="Masjid Raayat, the grand mosque of Tawi-Tawi, lit at dusk" width="2000" height="1333" loading="lazy"></figure>
+              <p>The grand mosque, the <em>masjid raayat</em>, is one of the works listed in Governor Sali’s biography, alongside the solar power plant, the isolation building and the capitol renovation.</p>
+            </div>
+          </li>
+          <li class="work" data-preview="assets/img/news-fisheries-center.webp" data-preview-crop="band">
+            <button type="button" class="work__row" aria-expanded="false" aria-controls="work-2">
+              <span class="work__n">02</span><span class="work__t">Regional Fisheries Research Center</span><span class="work__m">Pagasinan, Bongao</span><span class="work__s">Turned over Dec 7, 2026</span><span class="work__plus" aria-hidden="true"></span>
+            </button>
+            <div class="work__body" id="work-2">
+              <figure class="work__fig work__fig--band"><img src="assets/img/news-fisheries-center.webp" alt="Officials hold painted fish boards at the turnover of the rehabilitated Regional Fisheries Research Center" width="1920" height="1447" loading="lazy"></figure>
+              <p>The Provincial Government joined MAFAR in the turnover of the rehabilitated center, funded by the Government of Japan and implemented by FAO. The hatchery upgrade targets <strong>4,000</strong> small-scale aquafarmers and fishers. The project reached <strong>2,868</strong> women, 179% of its target of 1,600.</p>
+              <a class="link-arrow" href="https://tawi-tawi.gov.ph/content/pgo-tawi-tawi-joins-turnover-ceremony-of-rehabilitated-regional-fisheries-research-center/">Read the story</a>
+            </div>
+          </li>
+          <li class="work" data-preview="assets/img/sitangkai-waterway.jpg">
+            <button type="button" class="work__row" aria-expanded="false" aria-controls="work-3">
+              <span class="work__n">03</span><span class="work__t">Water-Energy-Food Nexus</span><span class="work__m">Sitangkai and Sibutu</span><span class="work__s">UNIDO-MinDA · project targets</span><span class="work__plus" aria-hidden="true"></span>
+            </button>
+            <div class="work__body" id="work-3">
+              <figure class="work__fig"><img src="assets/img/sitangkai-waterway.jpg" alt="A waterway in Sitangkai with small boats and houses over the water" width="2000" height="1231" loading="lazy"></figure>
+              <p>Governor Sali backs the UNIDO-MinDA Water-Energy-Food Nexus Project, funded by the Adaptation Fund. Its targets: a <strong>1,000-cubic-meter-per-day</strong> desalination plant in Sitangkai powered by a <strong>1-megawatt</strong> solar system, and a Level III water supply upgrade in Sibutu.</p>
+              <a class="link-arrow" href="https://tawi-tawi.gov.ph/content/governor-mang-sali-backs-unido-minda-water-energy-food-nexus-project-in-sitangkai-and-sibutu/">Read the story</a>
+            </div>
+          </li>
+          <li class="work" data-preview="assets/img/capitol-front.jpg">
+            <button type="button" class="work__row" aria-expanded="false" aria-controls="work-4">
+              <span class="work__n">04</span><span class="work__t">Capitol renovation</span><span class="work__m">Capitol Hills, Tubig Boh</span><span class="work__s">Named in the Governor’s bio</span><span class="work__plus" aria-hidden="true"></span>
+            </button>
+            <div class="work__body" id="work-4">
+              <figure class="work__fig"><img src="assets/img/capitol-front.jpg" alt="The Provincial Capitol seen from the front, with its wide stairway and lawn" width="2000" height="1334" loading="lazy"></figure>
+              <p>The renovation of the Provincial Capitol, the white domed building on Capitol Hills in Bongao, is listed among the Governor’s works.</p>
+            </div>
+          </li>
+          <li class="work" data-preview="">
+            <button type="button" class="work__row" aria-expanded="false" aria-controls="work-5">
+              <span class="work__n">05</span><span class="work__t">Solar power plant</span><span class="work__m">Power</span><span class="work__s">Named in the Governor’s bio</span><span class="work__plus" aria-hidden="true"></span>
+            </button>
+            <div class="work__body" id="work-5">
+              <div class="work__fig work__fig--none" aria-hidden="true"><span>Photo coming soon</span></div>
+              <p>A solar power plant leads the list of infrastructure in the Governor’s biography. Agenda point 8 promises power availability to every household.</p>
+            </div>
+          </li>
+          <li class="work" data-preview="">
+            <button type="button" class="work__row" aria-expanded="false" aria-controls="work-6">
+              <span class="work__n">06</span><span class="work__t">Isolation building, housing, roads and bridges</span><span class="work__m">Across the province</span><span class="work__s">Named in the Governor’s bio</span><span class="work__plus" aria-hidden="true"></span>
+            </button>
+            <div class="work__body" id="work-6">
+              <div class="work__fig work__fig--none" aria-hidden="true"><span>Photo coming soon</span></div>
+              <p>The isolation building, housing projects, and roads and bridges complete the list of works in the Governor’s biography. His first-year focus: cushioning the impact of COVID-19, disaster resilience and upgrading health services.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+      <div class="cursor-preview" aria-hidden="true" data-cursor-preview><div class="cursor-preview__in"><img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-cursor-img></div></div>
+    </section>
+
+    <!-- ===================== PRIDE ===================== -->
+    <section class="pride" id="pride" aria-labelledby="pride-h">
+      <div class="wrap">
+        <div class="pride__head">
+          <div class="sec-head">
+            <p class="idx">06</p>
+            <p class="kicker">Pride · Awards and firsts</p>
+          </div>
+          <h2 id="pride-h" class="display">Tawi-Tawi<br>takes the podium.</h2>
+        </div>
+
+        <div class="bento">
+          <article class="award award--xl">
+            <div class="award__img award__img--top"><img src="assets/img/news-muloc-medals.webp" alt="Three senior athletes at the podium of the City of Ilagan Athletics Tournament; the centre athlete wears a BARMM jersey and a gold medal" width="1029" height="1481" loading="lazy"></div>
+            <div class="award__body">
+              <p class="award__num"><strong data-count="6">6</strong> gold <strong data-count="2">2</strong> silver</p>
+              <h3 class="award__t">Usman Datu Malon Muloc</h3>
+              <p class="award__d">Master Veteran Category, 1st CITFA Invitational Athletic Tournament, Ilagan Sports Complex, City of Ilagan, Isabela. December 5–6, 2026.</p>
+              <a class="link-arrow" href="https://tawi-tawi.gov.ph/content/congratulations-to-mr-usman-datu-malon-muloc/">Read more <span class="sr">about Usman Datu Malon Muloc</span></a>
+            </div>
+          </article>
+
+          <article class="award award--tall">
+            <div class="award__img award__img--poster"><img src="assets/img/news-daris-yps-hero.webp" alt="The YPS HERO 2026 congratulatory photo for Serhan C. Daris: two men, one holding a plaque" width="1200" height="1500" loading="lazy"></div>
+            <div class="award__body">
+              <p class="award__tag">YPS HERO 2026</p>
+              <h3 class="award__t">Serhan C. Daris</h3>
+              <p class="award__d">Provincial Public Relations Officer, recognized by the Bangsamoro Youth Commission for his eco-peace initiative, GREEN KHUTBA: The Khalifah ng Kalikasan (K2K) Project.</p>
+              <a class="link-arrow" href="https://tawi-tawi.gov.ph/content/congratulations-to-mr-serhan-daris-provincial-public-relations-officer-of-the-provincial-government-of-tawi-tawi/">Read more <span class="sr">about Serhan C. Daris</span></a>
+            </div>
+          </article>
+
+          <article class="award award--tall">
+            <div class="award__img award__img--poster2"><img src="assets/img/news-jumaide-wps-champion.webp" alt="Hon. Dayang Carlsum Sangkula-Jumaide in a purple suit and hijab" width="512" height="640" loading="lazy"></div>
+            <div class="award__body">
+              <p class="award__tag">WPS Champion</p>
+              <h3 class="award__t">Hon. Dayang Carlsum Sangkula-Jumaide</h3>
+              <p class="award__d">Recognized as a Women, Peace and Security Champion by the Bangsamoro Women Commission (BWC).</p>
+              <a class="link-arrow" href="https://tawi-tawi.gov.ph/content/congratulations-hon-dayang-carlsum-sangkula-jumaide/">Read more <span class="sr">about Hon. Dayang Carlsum Sangkula-Jumaide</span></a>
+            </div>
+          </article>
+
+          <article class="award award--wide award--ink">
+            <div class="award__img"><img src="assets/img/news-gawad-pasasalamat.webp" alt="Six people on stage, three of them holding awards, at the Gawad Pasasalamat in Zamboanga City" width="1920" height="1292" loading="lazy"></div>
+            <div class="award__body">
+              <p class="award__tag">Gawad Pasasalamat</p>
+              <h3 class="award__t">From DICT IX and BASULTA</h3>
+              <p class="award__d">Presented to the Provincial Government of Tawi-Tawi, PICTO and PESO on November 27, 2026, in Zamboanga City, for their partnership on DICT programs.</p>
+              <a class="link-arrow link-arrow--light" href="https://tawi-tawi.gov.ph/content/dict-ix-and-basulta-presents-gawad-pasasalamat-to-the-provincial-government-of-tawi-tawi/">Read more <span class="sr">about the Gawad Pasasalamat</span></a>
+            </div>
+          </article>
+
+          <article class="award award--stat award--green">
+            <p class="award__big"><strong data-count="1400" data-sep>1,400</strong><span>th</span></p>
+            <h3 class="award__t">First Jollibee in the province</h3>
+            <p class="award__d">The Bongao branch is the company’s 1,400th store nationwide. Opening set for December 13, 2026.</p>
+            <a class="link-arrow link-arrow--light" href="https://tawi-tawi.gov.ph/content/pgo-tawi-tawi-welcomes-jollibee-delegation-ahead-of-first-ever-store-opening-in-the-province/">Read more <span class="sr">about the first Jollibee</span></a>
+          </article>
+
+          <article class="award award--stat award--sky">
+            <p class="award__big"><strong data-count="50">50</strong></p>
+            <h3 class="award__t">First-ever Pensioners’ Day</h3>
+            <p class="award__d">50 pensioners gathered with GSIS Zamboanga, through PESO. December 9, 2026, Rachel’s Place, Bongao.</p>
+            <a class="link-arrow" href="https://tawi-tawi.gov.ph/content/tawi-tawi-holds-first-ever-pensioners-day-celebration/">Read more <span class="sr">about Pensioners’ Day</span></a>
+          </article>
+
+          <article class="award award--stat award--paper">
+            <p class="award__big"><strong>LET</strong></p>
+            <h3 class="award__t">New teachers from a free review</h3>
+            <p class="award__d">Passers of the free 7-day LET review run through PESO were honored on December 14, 2026.</p>
+            <a class="link-arrow" href="https://tawi-tawi.gov.ph/content/pgo-tawi-tawi-celebrates-success-of-let-passers-who-joined-free-review-program/">Read more <span class="sr">about the LET passers</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== AGENDA ===================== -->
+    <section class="agenda" id="agenda" aria-labelledby="agenda-h" data-agenda>
+      <div class="agenda__pin">
+        <div class="wrap agenda__wrap">
+          <div class="agenda__head">
+            <div class="sec-head sec-head--light">
+              <p class="idx">07</p>
+              <p class="kicker kicker--light">GOV MANG SALI</p>
+            </div>
+            <h2 id="agenda-h" class="agenda__title">Expanded Eleven (11) Point Agenda</h2>
+            <p class="agenda__hint">Eleven points. Their first letters spell the Governor’s name. <span class="agenda__hint-ui">Pick a letter, or keep scrolling.</span></p>
+          </div>
+
+          <div class="acro" role="tablist" aria-label="The 11 agenda points, G O B M A N G S A L I" data-acro>
+            <button type="button" role="tab" class="acro__l" id="ag-t1" aria-controls="ag-p1" aria-selected="true"><span aria-hidden="true">G</span><span class="sr">Point 1</span></button>
+            <button type="button" role="tab" class="acro__l" id="ag-t2" aria-controls="ag-p2" aria-selected="false" tabindex="-1"><span aria-hidden="true">O</span><span class="sr">Point 2</span></button>
+            <button type="button" role="tab" class="acro__l" id="ag-t3" aria-controls="ag-p3" aria-selected="false" tabindex="-1"><span aria-hidden="true">B</span><span class="sr">Point 3</span></button>
+            <button type="button" role="tab" class="acro__l acro__l--gap" id="ag-t4" aria-controls="ag-p4" aria-selected="false" tabindex="-1"><span aria-hidden="true">M</span><span class="sr">Point 4</span></button>
+            <button type="button" role="tab" class="acro__l" id="ag-t5" aria-controls="ag-p5" aria-selected="false" tabindex="-1"><span aria-hidden="true">A</span><span class="sr">Point 5</span></button>
+            <button type="button" role="tab" class="acro__l" id="ag-t6" aria-controls="ag-p6" aria-selected="false" tabindex="-1"><span aria-hidden="true">N</span><span class="sr">Point 6</span></button>
+            <button type="button" role="tab" class="acro__l" id="ag-t7" aria-controls="ag-p7" aria-selected="false" tabindex="-1"><span aria-hidden="true">G</span><span class="sr">Point 7</span></button>
+            <button type="button" role="tab" class="acro__l acro__l--gap" id="ag-t8" aria-controls="ag-p8" aria-selected="false" tabindex="-1"><span aria-hidden="true">S</span><span class="sr">Point 8</span></button>
+            <button type="button" role="tab" class="acro__l" id="ag-t9" aria-controls="ag-p9" aria-selected="false" tabindex="-1"><span aria-hidden="true">A</span><span class="sr">Point 9</span></button>
+            <button type="button" role="tab" class="acro__l" id="ag-t10" aria-controls="ag-p10" aria-selected="false" tabindex="-1"><span aria-hidden="true">L</span><span class="sr">Point 10</span></button>
+            <button type="button" role="tab" class="acro__l" id="ag-t11" aria-controls="ag-p11" aria-selected="false" tabindex="-1"><span aria-hidden="true">I</span><span class="sr">Point 11</span></button>
+          </div>
+
+          <div class="agenda__panels">
+            <div class="agenda__progress" aria-hidden="true"><i data-agenda-bar></i></div>
+            <div class="agp" role="tabpanel" id="ag-p1" aria-labelledby="ag-t1"><p class="agp__n">01 / 11</p><h3 class="agp__t">Governance for prosperity, integrity and unity</h3><p class="agp__q"><b>G</b>overnance for Prosperity, Integrity and Unity in the Bangsamoro Autonomous Region in Muslim Mindanao (BARMM).</p></div>
+            <div class="agp" role="tabpanel" id="ag-p2" aria-labelledby="ag-t2"><p class="agp__n">02 / 11</p><h3 class="agp__t">Gateway and trading hub</h3><p class="agp__q"><b>O</b>pens its Gateway and make Tawi-Tawi as the main hub of trading in BARMM to the BIMPEAGA member countries and boost socioeconomic activities. (barter trading)</p></div>
+            <div class="agp" role="tabpanel" id="ag-p3" aria-labelledby="ag-t3"><p class="agp__n">03 / 11</p><h3 class="agp__t">Biggest BARMM revenue contributor</h3><p class="agp__q"><b>B</b>ecomes the BARMM biggest revenue contributor not only for aqua-agriculture product, but to eco-tourism industry and make it the tourist destination in BARMM.</p></div>
+            <div class="agp" role="tabpanel" id="ag-p4" aria-labelledby="ag-t4"><p class="agp__n">04 / 11</p><h3 class="agp__t">Halal commodities</h3><p class="agp__q"><b>M</b>anufacturing and producers of basic halal Commodities like Tuna, mackerel canning, semiprocessed seaweeds and other processed Aquatic food produce.</p></div>
+            <div class="agp" role="tabpanel" id="ag-p5" aria-labelledby="ag-t5"><p class="agp__n">05 / 11</p><h3 class="agp__t">Communication, transport and IT</h3><p class="agp__q"><b>A</b>dvancement to both Communication and Transportation facilities to Boost Economic Activities, Faster, accessible information Technology.</p></div>
+            <div class="agp" role="tabpanel" id="ag-p6" aria-labelledby="ag-t6"><p class="agp__n">06 / 11</p><h3 class="agp__t">Natural resources and disaster resilience</h3><p class="agp__q"><b>N</b>atural Resources Management Programs to Sustain Ecological and Environmental Protection for disaster resiliency. (ending illegal Fishing, illegal Logging &amp; illegal Quarrying of white beach sands) and support greening Tawi-Tawi programs.</p></div>
+            <div class="agp" role="tabpanel" id="ag-p7" aria-labelledby="ag-t7"><p class="agp__n">07 / 11</p><h3 class="agp__t">Gender and development</h3><p class="agp__q"><b>G</b>ender and development advocacy. (protection of children and woman)</p></div>
+            <div class="agp" role="tabpanel" id="ag-p8" aria-labelledby="ag-t8"><p class="agp__n">08 / 11</p><h3 class="agp__t">Health, education and basic services</h3><p class="agp__q"><b>S</b>ustainability and Development for Health, Education and Basic Services. (Water system improvement and Power availability to every households)</p></div>
+            <div class="agp" role="tabpanel" id="ag-p9" aria-labelledby="ag-t9"><p class="agp__n">09 / 11</p><h3 class="agp__t">Anti-drugs, anti-red tape, anti-terrorism</h3><p class="agp__q"><b>A</b>nti-Drug Abuse Campaign and Anti-RedTape, Anti-Terrorism and Extremism ending all forms of violence, to include war against Child Exploitation Trafficking.</p></div>
+            <div class="agp" role="tabpanel" id="ag-p10" aria-labelledby="ag-t10"><p class="agp__n">10 / 11</p><h3 class="agp__t">Livable Tawi-Tawi in six years</h3><p class="agp__q"><b>L</b>ivable Tawi-Tawi in the next six (6) years with Sufficient Foods, Effective Services, Enhanced Service Providers. Guaranteed income and secured foods, efficient educational and medical services and decent house in the entire province.</p></div>
+            <div class="agp" role="tabpanel" id="ag-p11" aria-labelledby="ag-t11"><p class="agp__n">11 / 11</p><h3 class="agp__t">Tawi-Tawi to the World</h3><p class="agp__q"><b>I</b>ntroducing Tawi-Tawi To The World and make it as a prime tourist destination with proud cultural heritage, scenic white sand beaches and deep sea diving sites and the most hospitable people of the south.</p></div>
+          </div>
+        </div>
+        <figure class="agenda__portrait" aria-hidden="true"><img src="assets/img/governor-portrait.jpg" alt="" width="1334" height="2000" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="services" id="services" aria-labelledby="services-h">
+      <div class="wrap">
+        <div class="services__head">
+          <div class="sec-head">
+            <p class="idx">08</p>
+            <p class="kicker">Services for citizens</p>
+          </div>
+          <h2 id="services-h" class="display">Services,<br>brought closer.</h2>
+          <div class="chips" role="group" aria-label="Filter services" data-filter="services">
+            <button type="button" class="chip" aria-pressed="true" data-f="all">All</button>
+            <button type="button" class="chip" aria-pressed="false" data-f="edu">Education</button>
+            <button type="button" class="chip" aria-pressed="false" data-f="car">Service caravans</button>
+            <button type="button" class="chip" aria-pressed="false" data-f="hea">Health</button>
+            <button type="button" class="chip" aria-pressed="false" data-f="soc">Social welfare</button>
+            <button type="button" class="chip" aria-pressed="false" data-f="dis">Disaster and public info</button>
+          </div>
+        </div>
+
+        <ul class="svc" data-svc>
+          <li class="svc__i" data-g="edu"><p class="svc__a">Education</p><h3 class="svc__t">Free LET review</h3><p class="svc__d">A free 7-day face-to-face review for aspiring teachers, set to become a regular program.</p><p class="svc__o"><span>Runs it</span>PESO</p></li>
+          <li class="svc__i" data-g="edu"><p class="svc__a">Education</p><h3 class="svc__t">YIS scholar allowance</h3><p class="svc__d">Monthly allowance for YIS scholars, claimed at the Conference Room, Provincial Capitol, with the YIS ID.</p><p class="svc__o"><span>Runs it</span>Provincial Government</p></li>
+          <li class="svc__i" data-g="edu"><p class="svc__a">Education</p><h3 class="svc__t">TESD scholarships and Free-TVET</h3><p class="svc__d"><b>3,692</b> scholars in 2026 with a total allocation of <b>₱93.25 million</b>, plus <b>500</b> Free-TVET slots across five trades.</p><p class="svc__o"><span>Runs it</span>PTESDC · Provincial Training Center</p></li>
+          <li class="svc__i" data-g="edu"><p class="svc__a">Education</p><h3 class="svc__t">Help for PNPA CAT passers</h3><p class="svc__d">Assistance for passers who want to pursue the academy, starting with a meeting at the Provincial Capitol.</p><p class="svc__o"><span>Runs it</span>Provincial Government</p></li>
+          <li class="svc__i" data-g="car"><p class="svc__a">Service caravan</p><h3 class="svc__t">PRC Mobile Services</h3><p class="svc__d">Licensure exam applications, Professional ID registration and renewal, and document certification, held in Bongao.</p><p class="svc__o"><span>Runs it</span>PESO-Coop with PRC</p></li>
+          <li class="svc__i" data-g="car"><p class="svc__a">Service caravan</p><h3 class="svc__t">GSIS Ginhawa Service Hub</h3><p class="svc__d">GSIS Touch eCard enrollment, premiums and claims help, and pensioners’ revalidation (APIR) at the PICTO-PESO Offices, Simandagit.</p><p class="svc__o"><span>Runs it</span>PESO with GSIS</p></li>
+          <li class="svc__i" data-g="hea"><p class="svc__a">Health</p><h3 class="svc__t">Multi-Specialty Medical and Surgical Mission</h3><p class="svc__d">The 5th mission was held in September 2026 at the MBHTE Gymnasium, Bongao, bringing specialized care to communities.</p><p class="svc__o"><span>Runs it</span>Provincial Government and partners</p></li>
+          <li class="svc__i" data-g="hea"><p class="svc__a">Health</p><h3 class="svc__t">Medical assistance (MAIP) and help desk</h3><p class="svc__d">Medical Assistance to Indigent Patients and medical assistance through the Public Assistance Help Desk.</p><p class="svc__o"><span>Runs it</span>Provincial Health Office</p></li>
+          <li class="svc__i" data-g="soc"><p class="svc__a">Social welfare</p><h3 class="svc__t">Unified PWD ID</h3><p class="svc__d">Provincial staff trained on the Unified Persons with Disability ID System to strengthen services for PWDs.</p><p class="svc__o"><span>Runs it</span>PDAO</p></li>
+          <li class="svc__i" data-g="soc"><p class="svc__a">Social welfare</p><h3 class="svc__t">₱20-per-kilo rice</h3><p class="svc__d">“Benteng Bigas, Meron Na!”: keeping ₱20 rice within reach of families across the island municipalities.</p><p class="svc__o"><span>Runs it</span>Office of the Governor with NFA</p></li>
+          <li class="svc__i" data-g="dis"><p class="svc__a">Disaster</p><h3 class="svc__t">El Niño preparedness</h3><p class="svc__d">Drought preparedness measures and the “Save Water Now!” advisory: use only what you need.</p><p class="svc__o"><span>Runs it</span>PDRRMO</p></li>
+          <li class="svc__i" data-g="dis"><p class="svc__a">Public info</p><h3 class="svc__t">Sanga-Sanga flight schedule</h3><p class="svc__d">Approved flights at Sanga-Sanga Airport, posted each month as an announcement.</p><p class="svc__o"><span>Runs it</span>Provincial Government</p></li>
+        </ul>
+        <div class="services__foot">
+          <p>Looking for an office? The directory lists <strong>83</strong> offices in 4 groups: provincial, national, BARMM ministries and the security sector.</p>
+          <a class="btn" href="https://tawi-tawi.gov.ph/directory/">Open the directory</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== KAMAHARDIKAAN ===================== -->
+    <section class="culture" aria-labelledby="culture-h">
+      <div class="culture__media" data-parallax>
+        <img class="crop-band" src="assets/img/bangkarera-2026.jpg" alt="Racers crouch in a painted boat at the 53rd Kamahardikaan Bangkarera as crowds watch from a stilt house" width="2000" height="1333" loading="lazy">
+      </div>
+      <div class="culture__marquee" aria-hidden="true"><div class="culture__track" data-marquee><span>Kamahardikaan</span><span>Bangkarera</span><span>Kamahardikaan</span><span>Bangkarera</span></div></div>
+      <div class="wrap culture__card">
+        <p class="kicker kicker--light">53rd Kamahardikaan sin Tawi-Tawi</p>
+        <h2 id="culture-h" class="culture__t">Bangkarera 2026</h2>
+        <p class="culture__d">September 7–8, 2026 · Karungdong, Bongao</p>
+      </div>
+    </section>
+
+    <!-- ===================== NEWS ===================== -->
+    <section class="news" id="news" aria-labelledby="news-h">
+      <div class="wrap">
+        <div class="news__head">
+          <div class="sec-head">
+            <p class="idx">09</p>
+            <p class="kicker">Latest news</p>
+          </div>
+          <h2 id="news-h" class="display">From the Capitol.</h2>
+          <a class="link-arrow" href="https://tawi-tawi.gov.ph/news/">All news</a>
+        </div>
+
+        <div class="news__feat">
+          <article class="story">
+            <a class="story__a" href="https://tawi-tawi.gov.ph/content/governor-sali-joins-the-celebration-of-the-tawi-tawi-provincial-athletic-association-meet-2026/">
+              <div class="story__img crop-band-wrap"><img src="assets/img/news-athletic-meet.jpg" alt="Governor Sali, the Vice Governor and guests, hands on hearts, at the Tawi-Tawi Provincial Athletic Association Meet 2026" width="2000" height="1333" loading="lazy"></div>
+              <p class="story__meta"><time datetime="2026-12-17">Dec 17, 2026</time><span>News</span></p>
+              <h3 class="story__t">Governor Sali Joins the Celebration of the Tawi-Tawi Provincial Athletic Association Meet 2026</h3>
+            </a>
+          </article>
+          <article class="story">
+            <a class="story__a" href="https://tawi-tawi.gov.ph/content/pgo-tawi-tawi-celebrates-success-of-let-passers-who-joined-free-review-program/">
+              <div class="story__img crop-band-wrap"><img src="assets/img/news-let-passers.webp" alt="LET passers and provincial officials gather at the Governor’s Lounge" width="1920" height="1280" loading="lazy"></div>
+              <p class="story__meta"><time datetime="2026-12-14">Dec 14, 2026</time><span>News</span></p>
+              <h3 class="story__t">PGO Tawi-Tawi Celebrates Success of LET Passers Who Joined Free Review Program</h3>
+            </a>
+          </article>
+          <article class="story">
+            <a class="story__a" href="https://tawi-tawi.gov.ph/content/pgo-tawi-tawi-welcomes-jollibee-delegation-ahead-of-first-ever-store-opening-in-the-province/">
+              <div class="story__img crop-band-wrap"><img src="assets/img/news-first-jollibee.webp" alt="Provincial officials welcome the Jollibee delegation" width="1920" height="1280" loading="lazy"></div>
+              <p class="story__meta"><time datetime="2026-12-13">Dec 13, 2026</time><span>News</span></p>
+              <h3 class="story__t">PGO Tawi-Tawi Welcomes Jollibee Delegation Ahead of First-Ever Store Opening in the Province</h3>
+            </a>
+          </article>
+        </div>
+
+        <ul class="newslist">
+          <li><a href="https://tawi-tawi.gov.ph/content/pgo-tawi-tawi-holds-4th-quarter-joint-meeting-of-pdrrmc-peswmc-and-pluc/"><time datetime="2026-12-16">Dec 16, 2026</time><span class="newslist__t">PGO Tawi-Tawi Holds 4th Quarter Joint Meeting of PDRRMC, PESWMC, and PLUC</span><span class="newslist__k">News</span></a></li>
+          <li><a href="https://tawi-tawi.gov.ph/content/pgo-tawi-tawi-welcomes-philippine-statistics-authority-delegation/"><time datetime="2026-12-15">Dec 15, 2026</time><span class="newslist__t">PGO Tawi-Tawi Welcomes Philippine Statistics Authority Delegation</span><span class="newslist__k">News</span></a></li>
+          <li><a href="https://tawi-tawi.gov.ph/content/provincial-government-of-tawi-tawi-brings-prc-mobile-services-closer-to-residents/"><time datetime="2026-12-13">Dec 13, 2026</time><span class="newslist__t">Provincial Government of Tawi-Tawi Brings PRC Mobile Services Closer to Residents</span><span class="newslist__k">News</span></a></li>
+          <li><a href="https://tawi-tawi.gov.ph/content/governor-mang-sali-highlights-responsible-public-financial-management-and-tawi-tawis-continuing-transformation-at-the-2026-pagba-convention/"><time datetime="2026-12-11">Dec 11, 2026</time><span class="newslist__t">Governor Mang Sali Highlights Responsible Public Financial Management and Tawi-Tawi’s Continuing Transformation at the 2026 PAGBA Convention</span><span class="newslist__k">News</span></a></li>
+          <li><a href="https://tawi-tawi.gov.ph/content/tawi-tawi-holds-first-ever-pensioners-day-celebration/"><time datetime="2026-12-09">Dec 9, 2026</time><span class="newslist__t">Tawi-Tawi Holds First-Ever Pensioners’ Day Celebration</span><span class="newslist__k">News</span></a></li>
+          <li><a href="https://tawi-tawi.gov.ph/announcement/yis-releasing-of-allowance-for-the-month-of-november-2026/"><time datetime="2026-12-07">Dec 7, 2026</time><span class="newslist__t">YIS releasing of allowance for the month of November 2026</span><span class="newslist__k">Announcement</span></a></li>
+          <li><a href="https://tawi-tawi.gov.ph/content/pgo-tawi-tawi-joins-turnover-ceremony-of-rehabilitated-regional-fisheries-research-center/"><time datetime="2026-12-07">Dec 7, 2026</time><span class="newslist__t">PGO Tawi-Tawi Joins Turnover Ceremony of Rehabilitated Regional Fisheries Research Center</span><span class="newslist__k">News</span></a></li>
+          <li><a href="https://tawi-tawi.gov.ph/content/congratulations-to-mr-usman-datu-malon-muloc/"><time datetime="2026-12-06">Dec 6, 2026</time><span class="newslist__t">Congratulations to Mr. Usman Datu Malon Muloc</span><span class="newslist__k">News</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== POLICIES / BOOK ===================== -->
+    <section class="policies" id="policies" aria-labelledby="policies-h">
+      <div class="wrap policies__wrap">
+        <div class="book-stage" data-book-stage>
+          <button type="button" class="book" data-book aria-pressed="false" aria-label="Open the Tawi-Tawi Gazette">
+            <span class="book__obj" data-book-obj>
+              <span class="book__pages" aria-hidden="true"></span>
+              <span class="book__inside" aria-hidden="true">
+                <span class="book__inside-k">Contents</span>
+                <span class="book__row"><b>341</b>Resolutions</span>
+                <span class="book__row"><b>11</b>Executive Orders</span>
+                <span class="book__row"><b>2</b>Ordinances</span>
+                <span class="book__inside-f">Series 1998–2025</span>
+              </span>
+              <span class="book__cover" aria-hidden="true">
+                <span class="book__cover-front">
+                  <img src="assets/img/seal.png" alt="" width="512" height="512" loading="lazy">
+                  <span class="book__title">Tawi-Tawi<br>Gazette</span>
+                  <span class="book__sub">Policies · Resolutions · Executive Orders · Ordinances</span>
+                  <span class="book__no">354</span>
+                </span>
+                <span class="book__cover-back"></span>
+              </span>
+              <span class="book__spine" aria-hidden="true"><span>TAWI-TAWI GAZETTE · 354</span></span>
+              <span class="book__back" aria-hidden="true"></span>
+            </span>
+            <span class="book__shadow" aria-hidden="true"></span>
+          </button>
+          <p class="book__hint" aria-hidden="true">Hover or tap the book</p>
+        </div>
+
+        <div class="policies__text">
+          <div class="sec-head">
+            <p class="idx">10</p>
+            <p class="kicker">Policies and transparency</p>
+          </div>
+          <h2 id="policies-h" class="display display--sm">Every resolution,<br>on the record.</h2>
+          <p class="policies__lede">The Tawi-Tawi Gazette holds <strong>354</strong> entries from the Sangguniang Panlalawigan and the Governor: 341 resolutions, 11 executive orders and 2 ordinances, with PDF downloads.</p>
+          <ul class="linkblock">
+            <li><a href="https://tawi-tawi.gov.ph/policies/"><span class="linkblock__n">354</span><span class="linkblock__t">Browse the policies</span><span class="linkblock__d">Ordinances, resolutions, executive orders</span></a></li>
+            <li><a href="https://tawi-tawi.gov.ph/directory/"><span class="linkblock__n">83</span><span class="linkblock__t">Office directory</span><span class="linkblock__d">Provincial, national, BARMM, security sector</span></a></li>
+            <li><a href="https://tawi-tawi.gov.ph/sangguniang-panlalawigan/"><span class="linkblock__n">SP</span><span class="linkblock__t">Sangguniang Panlalawigan</span><span class="linkblock__d">The provincial board, 2025 roster</span></a></li>
+            <li><a href="https://www.officialgazette.gov.ph/"><span class="linkblock__n">PH</span><span class="linkblock__t">Official Gazette</span><span class="linkblock__d">The national record</span></a></li>
+          </ul>
+          <p class="reserved">Reserved for the Citizen’s Charter, FOI and Full Disclosure documents, once the province provides them.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="contact" id="contact" aria-labelledby="contact-h">
+      <div class="wrap contact__wrap">
+        <div class="contact__main">
+          <div class="sec-head sec-head--light">
+            <p class="idx">11</p>
+            <p class="kicker kicker--light">Contact</p>
+          </div>
+          <h2 id="contact-h" class="contact__t">Visit the<br>Capitol.</h2>
+          <p class="contact__status" data-open-status-wrap><span class="dot" aria-hidden="true"></span><span data-open-status>Open Monday–Friday, 8:00 am – 5:00 pm</span></p>
+          <a class="contact__mail" href="mailto:kasalitawitawi2019@gmail.com">kasalitawitawi2019@gmail.com</a>
+          <dl class="contact__grid">
+            <div><dt>Address</dt><dd>Provincial Capitol<br>Capitol Hills, Tubig Boh<br>Bongao, Tawi-Tawi, Philippines</dd></div>
+            <div><dt>Phone</dt><dd><a href="tel:+639662732237">+63 966 273 2237</a><br><a href="tel:+639305135195">+63 930 513 5195</a></dd></div>
+            <div><dt>Hours</dt><dd>Monday–Friday<br>8:00 am – 5:00 pm</dd></div>
+            <div><dt>Follow</dt><dd><a href="https://www.facebook.com/tawitawigovernment/">Facebook</a><br><a href="https://www.google.com/maps/search/?api=1&amp;query=Provincial+Capitol+Bongao+Tawi-Tawi">Open in Maps</a></dd></div>
+          </dl>
+          <a class="btn btn--light" href="https://tawi-tawi.gov.ph/contact-us/">Send a message</a>
+        </div>
+        <figure class="contact__img"><img src="assets/img/capitol-front.jpg" alt="The front of the Provincial Capitol with its wide stairway" width="2000" height="1334" loading="lazy"></figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER (GOVPH) ===================== -->
+  <footer class="footer">
+    <div class="wrap footer__wrap">
+      <div class="footer__brand">
+        <img src="assets/img/phil-seal.png" alt="Seal of the Republic of the Philippines" width="280" height="280" loading="lazy">
+        <div>
+          <p class="footer__rp">Republic of the Philippines</p>
+          <p class="footer__small">All content is in the public domain unless otherwise stated.</p>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h2 class="footer__h">About GOVPH</h2>
+        <p class="footer__small">Learn more about the Philippine government, its structure, how government works and the people behind it.</p>
+        <ul>
+          <li><a href="https://www.gov.ph/">GOV.PH</a></li>
+          <li><a href="https://www.gov.ph/data">Open Data Portal</a></li>
+          <li><a href="https://www.officialgazette.gov.ph/">Official Gazette</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2 class="footer__h">Government Links</h2>
+        <ul>
+          <li><a href="https://president.gov.ph/">Office of the President</a></li>
+          <li><a href="https://ovp.gov.ph/">Office of the Vice President</a></li>
+          <li><a href="https://www.senate.gov.ph/">Senate of the Philippines</a></li>
+          <li><a href="https://www.congress.gov.ph/">House of Representatives</a></li>
+          <li><a href="https://sc.judiciary.gov.ph/">Supreme Court</a></li>
+          <li><a href="https://ca.judiciary.gov.ph/">Court of Appeals</a></li>
+          <li><a href="https://sb.judiciary.gov.ph/">Sandiganbayan</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2 class="footer__h">Province</h2>
+        <ul>
+          <li><a href="https://tawi-tawi.gov.ph/the-governor/">The Governor</a></li>
+          <li><a href="https://tawi-tawi.gov.ph/sangguniang-panlalawigan/">Sangguniang Panlalawigan</a></li>
+          <li><a href="https://tawi-tawi.gov.ph/history/">History</a></li>
+          <li><a href="https://tawi-tawi.gov.ph/policies/">Policies</a></li>
+          <li><a href="https://tawi-tawi.gov.ph/directory/">Directory</a></li>
+          <li><a href="https://tawi-tawi.gov.ph/contact-us/">Contact us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__word" aria-hidden="true">TAWI-TAWI</div>
+    <div class="wrap footer__base">
+      <p><img src="assets/img/seal.png" alt="" width="28" height="28" loading="lazy"> Copyright © 2026 Provincial Government of Tawi-Tawi. All rights reserved.</p>
+      <p class="footer__tag">Gobyernong kaSali ang lahat</p>
+      <a href="#top" class="footer__top">Back to top</a>
+    </div>
+  </footer>
+
+  <p class="concept-tag" aria-hidden="true">Concept 4 · LAYAG</p>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="clouds.js?v=5"></script>
+  <script src="main.js?v=5"></script>
+</body>
+</html>
+
+
